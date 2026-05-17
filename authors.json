@@ -1,0 +1,44 @@
+[
+  {
+    "_id": { "$oid": "664f1a2b3c4d5e6f7a8b9001" },
+    "name": "ابن خلدون",
+    "email": "ibn.khaldoun@example.com",
+    "password": "secret123"
+  },
+  {
+    "_id": { "$oid": "664f1a2b3c4d5e6f7a8b9002" },
+    "name": "الطاهر وطار",
+    "email": "tahar.wattar@example.com",
+    "password": "secret123"
+  },
+  {
+    "_id": { "$oid": "664f1a2b3c4d5e6f7a8b9003" },
+    "name": "نجيب محفوظ",
+    "email": "naguib.mahfouz@example.com",
+    "password": "secret123"
+  },
+  {
+    "_id": { "$oid": "664f1a2b3c4d5e6f7a8b9004" },
+    "name": "محمد ديب",
+    "email": "mohammed.dib@example.com",
+    "password": "secret123"
+  },
+  {
+    "_id": { "$oid": "664f1a2b3c4d5e6f7a8b9005" },
+    "name": "الطيب صالح",
+    "email": "tayeb.salih@example.com",
+    "password": "secret123"
+  },
+  {
+    "_id": { "$oid": "664f1a2b3c4d5e6f7a8b9006" },
+    "name": "كاتب ياسين",
+    "email": "kateb.yacine@example.com",
+    "password": "secret123"
+  },
+  {
+    "_id": { "$oid": "664f1a2b3c4d5e6f7a8b9007" },
+    "name": "ابن بطوطة",
+    "email": "ibn.battuta@example.com",
+    "password": "secret123"
+  }
+]

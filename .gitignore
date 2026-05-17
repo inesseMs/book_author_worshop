@@ -1,0 +1,19 @@
+.env
+.env.local
+.env.production
+
+*.pem
+*.key
+credentials.json
+
+node_modules/
+dist/
+build/
+
+npm-debug.log
+.DS_Store
+
+# Optional
+coverage/
+
+.vscode/
